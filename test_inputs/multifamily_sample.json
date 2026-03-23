@@ -1,0 +1,21 @@
+{
+  "property_name": "Maple Grove Apartments",
+  "address": "123 Main St, Austin TX 78701",
+  "purchase_price": 5000000,
+  "year_built": 2005,
+  "num_units": 48,
+  "unit_mix": [
+    {"count": 24, "bed": "1", "rent": 1100},
+    {"count": 16, "bed": "2", "rent": 1450},
+    {"count": 8,  "bed": "3", "rent": 1800}
+  ],
+  "vacancy_rate": 0.07,
+  "opex_ratio": 0.40,
+  "rent_growth": 0.03,
+  "exit_cap_rate": 0.055,
+  "loan_amount": 3500000,
+  "interest_rate": 0.065,
+  "amortization": 30,
+  "loan_term": 10,
+  "acquisition_costs_pct": 0.015
+}

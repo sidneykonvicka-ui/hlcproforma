@@ -1,0 +1,21 @@
+{
+  "property_name": "Dollar General Pflugerville",
+  "address": "789 Commerce Dr, Pflugerville TX 78660",
+  "purchase_price": 2100000,
+  "year_built": 2019,
+  "rentable_sf": 9100,
+  "lease_rate": 14.50,
+  "tenant_name": "Dollar General",
+  "credit_rating": "Investment Grade",
+  "lease_term_remaining": 12,
+  "rent_bump_type": "flat",
+  "rent_growth": 0.10,
+  "vacancy_rate": 0.0,
+  "opex_ratio": 0.05,
+  "exit_cap_rate": 0.065,
+  "loan_amount": 1575000,
+  "interest_rate": 0.0675,
+  "amortization": 25,
+  "loan_term": 10,
+  "acquisition_costs_pct": 0.015
+}
