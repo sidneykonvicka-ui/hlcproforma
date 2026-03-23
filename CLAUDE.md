@@ -141,3 +141,10 @@ python main.py --json path/to/inputs.json --asset-class multifamily
 - IRR uses `numpy_financial.irr()` on equity cash flows: `[-equity, cf1, ..., cf_n + net_sale_proceeds]`
 - Exit value = NOI Year 6 / exit cap rate
 - Loan payoff uses standard amortization formula at month `hold_years * 12`
+
+## Agent Instructions
+- This is a Python CLI pro forma tool for CRE underwriting
+- Asset classes: multifamily, industrial, NNN retail
+- Stack: Python, openpyxl, numpy-financial
+- Output goes to `./outputs/`
+- **Always preserve existing Excel formatting rules when modifying `excel/builder.py`** — do not change colors, fonts, fill patterns, number formats, or column width logic unless explicitly asked
