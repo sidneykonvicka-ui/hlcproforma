@@ -65,14 +65,15 @@ def main():
 
     # Run calculations
     print("\nRunning calculations ...")
-    from models.proforma import project_years, compute_returns
+    from models.proforma import project_years, compute_returns, sensitivity_table
     years = project_years(inputs, asset_class, hold_years=5)
     returns = compute_returns(inputs, years, asset_class)
+    sens = sensitivity_table(inputs, years, asset_class)
 
     # Build Excel
     print("Building Excel workbook ...")
     from excel.builder import build_workbook
-    filepath = build_workbook(inputs, asset_class, years, returns, output_dir=args.output_dir)
+    filepath = build_workbook(inputs, asset_class, years, returns, sensitivity=sens, output_dir=args.output_dir)
 
     print(f"\n✓ Pro forma saved to:\n  {filepath}\n")
 
